@@ -8,6 +8,7 @@ Git是目前世界上最先进的分布式版本控制系统（没有之一）�
 在命令行输入：
 
 $ git config --global user.name "Your Name"
+
 $ git config --global user.email "email@example.com"
 
 因为Git是分布式版本控制系统，所以，每个机器都必须自报家门：你的名字和Email地址。
