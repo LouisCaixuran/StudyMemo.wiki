@@ -36,6 +36,7 @@ pwd命令用于显示当前目录。在我的Mac上，这个仓库位于/Users/m
 $ git init
 
 Initialized empty Git repository in /Users/michael/learngit/.git/
+
 瞬间Git就把仓库建好了，而且告诉你是一个空的仓库（empty Git repository），细心的读者可以发现当前目录下多了一个.git的目录，这个目录是Git来跟踪管理版本库的，没事千万不要手动修改这个目录里面的文件，不然改乱了，就把Git仓库给破坏了。
 
 如果你没有看到.git目录，那是因为这个目录默认是隐藏的，用ls -ah命令就可以看见。
@@ -51,6 +52,7 @@ Initialized empty Git repository in /Users/michael/learngit/.git/
 
 Git is a version control system.
 Git is free software.
+
 一定要放到learngit目录下（子目录也行），因为这是一个Git仓库，放到其他地方Git再厉害也找不到这个文件。
 
 和把大象放到冰箱需要3步相比，把一个文件放到Git仓库只需要两步。
